@@ -6,14 +6,14 @@
 
 </div>
 
-## 🚀 About Me
+##  About Me
 
-- 💻 I’m a **Flutter Developer** based in **Egypt**
-- 🔭 Currently working on **cross-platform mobile apps**
-- 🌱 Currently learning **advanced Flutter and clean architecture**
-- 🤝 Open to collaborating on **open-source projects**
+-  I’m a **Flutter Developer** based in **Egypt**
+-  Currently working on **cross-platform mobile apps**
+-  Currently learning **advanced Flutter and clean architecture**
+-  Open to collaborating on **open-source projects**
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 <div align="center">
 
@@ -21,7 +21,7 @@
 
 </div>
 
-## 📊 GitHub Streak
+##  GitHub Streak
 
 <div align="center">
 
@@ -29,7 +29,7 @@
 
 </div>
 
-## 🐍 Contributions
+##  Contributions
 
 <div align="center">
 
@@ -40,7 +40,7 @@
 
 </div>
 
-## 📫 Connect With Me
+##  Connect With Me
 
 <div align="center">
 
