@@ -1,38 +1,52 @@
 <div align="center">
 
-<img src="header.svg" width="100%" alt="Mohamed Tarek, Flutter Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=220&section=header&text=Mohamed%20Tarek&fontSize=60&fontColor=ffffff&animation=fadeIn" width="100%" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&size=26&duration=3500&pause=1000&color=D4AF37&center=true&vCenter=true&width=600&lines=Crafting+elegant+mobile+experiences;One+codebase%2C+every+platform" alt="tagline" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=600&lines=Hi+there+%F0%9F%91%8B+I'm+Mohamed+Tarek;Flutter+Developer;Always+learning+new+things" alt="typing animation" />
 
 </div>
 
----
+## 🚀 About Me
+
+- 💻 I’m a **Flutter Developer** based in **Egypt**
+- 🔭 Currently working on **cross-platform mobile apps**
+- 🌱 Currently learning **advanced Flutter and clean architecture**
+- 🤝 Open to collaborating on **open-source projects**
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-### ABOUT
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,git,github,androidstudio,vscode,postman&perline=10" alt="tech stack" />
 
-Flutter developer based in Egypt, building cross-platform mobile apps.<br/>
-Currently deepening my knowledge of advanced Flutter and clean architecture.<br/>
-Open to collaboration on open-source projects.
+</div>
 
-### EXPERTISE
+## 📊 GitHub Streak
 
-<img src="https://img.shields.io/badge/Flutter-0D0D0D?style=for-the-badge" alt="Flutter" />
-<img src="https://img.shields.io/badge/Dart-0D0D0D?style=for-the-badge" alt="Dart" />
-<img src="https://img.shields.io/badge/Firebase-0D0D0D?style=for-the-badge" alt="Firebase" />
-<img src="https://img.shields.io/badge/REST%20API-0D0D0D?style=for-the-badge" alt="REST API" />
-<img src="https://img.shields.io/badge/Git-0D0D0D?style=for-the-badge" alt="Git" />
+<div align="center">
 
-### ACTIVITY
+<img src="https://streak-stats.demolab.com?user=motarek-k&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://streak-stats.demolab.com?user=motarek-k&hide_border=true&background=07080C&ring=D4AF37&fire=D4AF37&currStreakNum=FFE9A8&sideNums=FFE9A8&currStreakLabel=D4AF37&sideLabels=C9B46A&dates=8B8B8B&stroke=3A3216" alt="GitHub streak" />
+</div>
 
-<img src="https://raw.githubusercontent.com/motarek-k/motarek-k/output/snake.svg" width="100%" alt="contribution snake" />
+## 🐍 Contributions
 
-### CONTACT
+<div align="center">
 
-[<img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge" alt="LinkedIn" />](https://www.linkedin.com/in/mohamed-tarek-96986931b)
-[<img src="https://img.shields.io/badge/Email-0D0D0D?style=for-the-badge" alt="Email" />](mailto:mtarq0655@gmail.com)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/motarek-k/motarek-k/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/motarek-k/motarek-k/output/snake.svg" alt="contribution snake" width="100%" />
+</picture>
+
+</div>
+
+## 📫 Connect With Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-tarek-96986931b)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mtarq0655@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" width="100%" alt="footer" />
 
 </div>
